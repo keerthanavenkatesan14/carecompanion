@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Companion</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Icons (FontAwesome) -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px 20px;
+    }
+
+    header .icon {
+      font-size: 3em;
+      color: #ff00ff;
+      text-shadow: 0 0 15px #ff00ff, 0 0 25px #00ffe0;
+    }
+
+    header h1 {
+      font-size: 3.5em;
+      font-weight: 800;
+      background: linear-gradient(90deg, #00ffe0, #ff00ff, #00ffe0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 25px rgba(0, 255, 224, 0.9);
+      margin: 15px 0 10px;
+    }
+
+    header p {
+      font-size: 1.3em;
+      font-weight: 600;
+      color: #f5f5f5;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+      margin-bottom: 25px;
+    }
+
+    .btn-login {
+      display: inline-block;
+      padding: 12px 35px;
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(90deg, #00ffe0, #ff00ff, #00ffe0);
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s ease;
+      box-shadow: 0 0 18px rgba(0, 255, 224, 0.6);
+    }
+
+    .btn-login:hover {
+      box-shadow: 0 0 20px #00ffe0, 0 0 35px #ff00ff;
+      transform: scale(1.05);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      padding: 40px 60px 60px;
+    }
+
+    .feature-box {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 20px;
+      height: 210px; /* fixed height for neatness */
+      transition: 0.3s ease;
+      box-shadow: inset 0 0 12px rgba(0, 255, 224, 0.3);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      text-align: center;
+    }
+
+    .feature-box:hover {
+      box-shadow: 0 0 18px #00ffe0, 0 0 35px #ff00ff;
+      transform: scale(1.05);
+    }
+
+    .feature-box i {
+      font-size: 2em;
+      margin-bottom: 10px;
+      color: #00ffe0;
+      text-shadow: 0 0 10px #ff00ff;
+    }
+
+    .feature-box h3 {
+      font-size: 1.2em;
+      font-weight: 700;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #00ffe0, #ff00ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .feature-box p {
+      font-size: 0.95em;
+      font-weight: 400;
+      color: #ddd;
+      line-height: 1.4;
+    }
+
+    /* ----------------- Responsive Styles ---------------- */
+    @media (max-width: 992px) {
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px 30px 50px;
+      }
+      header h1 {
+        font-size: 2.8em;
+      }
+      header p {
+        font-size: 1.1em;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .features {
+        grid-template-columns: 1fr;
+        padding: 20px;
+      }
+      header h1 {
+        font-size: 2.2em;
+      }
+      header p {
+        font-size: 1em;
+      }
+      .feature-box {
+        height: auto; /* let it expand naturally */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="icon"><i class="fas fa-hand-holding-heart"></i></div>
+    <h1>Care Companion</h1>
+    <p>🌟 Your trusted partner in hope, healing, and strength 🌟</p>
+    <a href="register.html" class="btn-login">Sign In / Login</a>
+  </header>
+
+  <section class="features">
+    <div class="feature-box">
+      <i class="fas fa-spa"></i>
+      <h3>🧘 Meditation</h3>
+      <p>Peaceful guided sessions to relax the body, mind, and spirit during recovery.Calm your mind with soothing guided meditations.A peaceful pause to help reduce stress and anxiety.Find inner strength with simple breathing and focus exercises.</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fas fa-notes-medical"></i>
+      <h3>💊 Health Care</h3>
+      <p>Trusted care tips and medical guidance to support daily wellbeing.Practical tips for managing health every day.Easy-to-follow care advice to support recovery.Your health, simplified with trusted guidance.</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fas fa-apple-alt"></i>
+      <h3>🥗 Diet Plan</h3>
+      <p>Personalized nutrition suggestions to boost energy and aid healing.Nutritious meal ideas tailored for healing.Boost immunity with balanced diet suggestions.Daily food tips to stay energized and healthy.</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fas fa-book-open"></i>
+      <h3>🌈 Path of Hope</h3>
+      <p>Read inspiring , motivational stories that bring courage and positivity.Read uplifting survivor journeys full of courage.Stories that inspire strength in difficult times.Hope-filled experiences to remind you you’re not alone</p>
+    </div>
+
+    <div class="feature-box">
+      <i class="fas fa-heart"></i>
+      <h3>🙏 Gratitude Notes</h3>
+      <p>A safe place to write daily reflections, gratitude, and personal thoughts.Write and reflect on the little joys of your day.A safe space to note down what makes you smile.Capture your gratitude    and celebrate small wins.</p> 
+    </div>
+
+    <div class="feature-box">
+      <i class="fas fa-dumbbell"></i>
+      <h3>🌟 Activity</h3>
+      <p>Simple breathing exercises and light activities to reduce stress and refresh the mind.Gentle exercises to refresh body and mind.Light movements and breathing to reduce stress.Daily activities to stay active and positive.</p>
+    </div>
+  </section>
+
+</body>
+</html>
